@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "VIP Email Notifier",
+  "version": "1.0",
+  "description": "Get notified when you receive emails from important contacts.",
+  "permissions": [
+    "storage",
+    "alarms",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://mail.google.com/"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "index.html"
+  }
+}

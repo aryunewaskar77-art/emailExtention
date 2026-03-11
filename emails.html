@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIP Email Dashboard</title>
+    <link rel="stylesheet" href="./emails.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1>📧 Email Dashboard</h1>
+                <div class="header-actions">
+                    <button id="refreshBtn" class="btn-refresh">🔄 Refresh</button>
+                    <button id="manageVipsBtn" class="btn-manage">⚙️ Manage VIPs</button>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Important Emails Section -->
+            <section class="email-section important">
+                <div class="section-header">
+                    <h2>⭐ Important Emails</h2>
+                    <span id="importantCount" class="count-badge">0</span>
+                </div>
+                <div id="importantEmailsList" class="emails-list">
+                    <div class="empty-state">
+                        <p>No important emails from your VIP list.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Regular Emails Section -->
+            <section class="email-section regular">
+                <div class="section-header">
+                    <h2>📬 Other Emails</h2>
+                    <span id="regularCount" class="count-badge">0</span>
+                </div>
+                <div id="regularEmailsList" class="emails-list">
+                    <div class="empty-state">
+                        <p>No other emails found.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Last updated: <span id="lastUpdate">Never</span></p>
+        </footer>
+    </div>
+
+    <script src="./emails-page.js"></script>
+</body>
+
+</html>
